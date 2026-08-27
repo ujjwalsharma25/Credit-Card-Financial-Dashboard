@@ -13,10 +13,12 @@ This project simulates the role of a **Data Analyst**, working with transaction 
 ## 📊 Dashboard Preview
 
 ### 💳 Credit Card Transaction Report
-![Transaction Report](images/transaction_report.png)
+![Transaction Report]<img width="1760" height="992" alt="Screenshot 2026-08-27 130444" src="https://github.com/user-attachments/assets/3d4dc522-598d-4197-985f-7a4e73757216" />
+
 
 ### 👥 Credit Card Customer Report
-![Customer Report](images/customer_report.png)
+![Customer Report]<img width="1770" height="995" alt="Screenshot 2026-08-27 130508" src="https://github.com/user-attachments/assets/36a87d51-5cc2-4adb-aa08-224f70c952b3" />
+
 
 ## 🛠️ Tech Stack
 
@@ -79,6 +81,6 @@ This project simulates the role of a **Data Analyst**, working with transaction 
 ## 👨‍💻 Author
 
 **Ujjwal Sharma** — B.Tech CSE
-🔗 [LinkedIn](#)
+🔗 [LinkedIn](#) https://linkedin.com/in/ujjwal-sharma-934100379
 
 ⭐ If you found this project useful, don't forget to star the repo!
